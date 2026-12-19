@@ -24,7 +24,7 @@
 
 ## 🧰 Tech Stack
 
-<img src="assets/skills/tech-stack.svg" alt="Tech stack. Core: React, TypeScript, Next.js, Node.js, React Native, PostgreSQL. Languages: JavaScript, TypeScript, Go, GraphQL, HTML5, CSS3. Frontend: React, Next.js, React Router, Redux, Tailwind CSS, DaisyUI, Bootstrap, Vite, Chart.js. Motion and 3D: GSAP, Framer Motion, Three.js, React Three Fiber. Mobile and desktop: React Native, Expo, Expo Router, EAS, Electron, Zustand. Backend: Node.js, Express.js, Fastify, Prisma, REST APIs, JWT, Zod. Databases: PostgreSQL, MongoDB, MySQL, Supabase, Neon, Firebase. AI and vision: ONNX Runtime, YOLOv8, COCO-SSD, PyTorch, TensorFlow, Tesseract.js. DevOps and cloud: Docker, AWS, Nginx, Vercel, Netlify, Cloudflare. Tools and testing: Git, GitHub, Vitest, Playwright, Postman, Figma, Canva." width="100%">
+<img src="assets/skills/tech-stack.svg" alt="Tech stack. Core: React, TypeScript, Next.js, Node.js, React Native, PostgreSQL. Languages: JavaScript, TypeScript, Go, GraphQL, HTML5, CSS3. Frontend: React, Next.js, React Router, Redux, Tailwind CSS, DaisyUI, Bootstrap, Vite, Chart.js. Motion and 3D: GSAP, Framer Motion, Three.js, React Three Fiber. Mobile and desktop: React Native, Expo, Expo Router, EAS, Electron, Zustand, Firebase Cloud Messaging. Backend: Node.js, Express.js, Fastify, Prisma, REST APIs, JWT, Zod, Netlify Functions, Resend. Databases: PostgreSQL, MongoDB, MySQL, Supabase, Neon, Firebase. AI and vision: ONNX Runtime, YOLOv8, COCO-SSD, PyTorch, TensorFlow, Tesseract.js. DevOps and cloud: Docker, AWS, Nginx, Vercel, Netlify, Cloudflare. Tools and testing: Git, GitHub, Vitest, Playwright, Postman, Figma, Canva." width="100%">
 
 </div>
 
